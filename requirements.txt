@@ -2,6 +2,7 @@ langchain
 langchain-openai
 python-dotenv
 langchain-anthropic
+langgraph
 # ipykernel>=7.1.0
 # langchain-model-profiles>=0.0.4
 # langchain-tavily>=0.2.13
@@ -12,7 +13,7 @@ langchain-anthropic
 # langchain-text-splitters>=1.0.0
 # mcp>=1.21.1
 # langchain-mcp-adapters>=0.1.13
-# langgraph>=1.0.3
+
 # langgraph-cli>=0.4.9
 # langgraph-api>=0.5.37
 # ipywidgets>=8.1.8
