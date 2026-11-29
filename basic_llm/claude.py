@@ -9,7 +9,7 @@ model = init_chat_model(
 )
 
 response = model.invoke(
-    "What's the capital of South Africa, and what's it's radiius?")
+    "What's the capital of South Africa, and what's its area?")
 
 print('LLM Response:')
 print(response.content)
